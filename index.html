@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ассалаумағалейкум</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #1a5f2a 0%, #2d8b4a 100%);
+      color: #fff;
+    }
+    .container {
+      text-align: center;
+    }
+    button {
+      font-size: 1.2rem;
+      padding: 1rem 2rem;
+      border: none;
+      border-radius: 12px;
+      background: #fff;
+      color: #1a5f2a;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+    button:active {
+      transform: scale(0.98);
+    }
+    .greeting {
+      margin-top: 1.5rem;
+      font-size: 1.8rem;
+      font-weight: 600;
+      min-height: 2.5rem;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .greeting.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button type="button" onclick="showGreeting()">Бас</button>
+    <p class="greeting" id="greeting"></p>
+  </div>
+  <script>
+    function showGreeting() {
+      var el = document.getElementById('greeting');
+      el.textContent = 'Ассалаумағалейкум';
+      el.classList.add('show');
+    }
+  </script>
+</body>
+</html>
